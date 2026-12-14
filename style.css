@@ -1,0 +1,60 @@
+/* Always begin with the CSS reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+/* 
+
+In the CSS rest. 
+
+1. margin, padding and box-sizing are the properties
+2. 0, 0, and 'content-box' are the values
+3. the prperty plus the value is the declaration (margin: 0;)
+4. from line 3 to line 7 (without the '*' is called the declaration block)
+5. from line 3 to line 7 (with the '*' is called the CSS Rule)
+
+*/
+
+/* Aways set you base styles */
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    padding: 60px 40px;
+}
+
+footer {
+    padding: 60px 40px;
+}
+
+/* End base CSS */
+
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav {
+    background-color: navy;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.list-items {
+    display: flex;
+    gap: 40px
+}
